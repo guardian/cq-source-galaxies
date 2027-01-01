@@ -29,7 +29,7 @@ jobs:
       - name: Test
         run: make test
       - name: Setup Cloudquery CLI
-        uses: cloudquery/setup-cloudquery@757b19eb8496cf9e89a78de54f2c677253f54f6b # v5.0.3
+        uses: cloudquery/setup-cloudquery@4d3bade831a3e5ba5b849341290d363d98c1776c # v5.0.6
         with:
           version: 'v6.52.2'
       - name: gen
